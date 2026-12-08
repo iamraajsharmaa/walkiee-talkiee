@@ -1,12 +1,12 @@
 {
-  "projectId": "astral-glass-p4cnq",
-  "appId": "1:795517761427:web:1438f67a7c29e966aa9a66",
-  "apiKey": "AIzaSyAiIJ3X5P8uMiozYS7DW48khMsGFV_ukYY",
-  "authDomain": "astral-glass-p4cnq.firebaseapp.com",
-  "firestoreDatabaseId": "ai-studio-5aecc0c9-bcbf-4c98-b7e9-b66f17ae181c",
-  "storageBucket": "astral-glass-p4cnq.firebasestorage.app",
-  "messagingSenderId": "795517761427",
-  "measurementId": "",
-  "oAuthClientId": "795517761427-724iv8uomtd1lrtnei4de4qk74r2g6ui.apps.googleusercontent.com",
-  "recaptchaSiteKey": ""
+  "apiKey": "AIzaSyDlLNg6EccFXdQLRJkyqVoyEuWVAac-DwY",
+  "authDomain": "walkiee-talkiee.firebaseapp.com",
+  "databaseURL": "https://walkiee-talkiee-default-rtdb.firebaseio.com",
+  "projectId": "walkiee-talkiee",
+  "storageBucket": "walkiee-talkiee.firebasestorage.app",
+  "messagingSenderId": "482379877106",
+  "appId": "1:482379877106:web:7a288898cbf14127309e6b",
+  "measurementId": "G-N8TCW6XNMH",
+  "firestoreDatabaseId": "(default)"
 }
+```[span_3](start_span)[span_3](end_span)[span_4](start_span)[span_4](end_span)
